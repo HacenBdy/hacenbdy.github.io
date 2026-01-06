@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOORA - Suivez le Football Africain</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- En-tête du site -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-futbol"></i>
+                <h1>KOORA</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#" class="active"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="#equipes-section"><i class="fas fa-users"></i> Équipes</a></li>
+                    <li><a href="#matches-section"><i class="fas fa-calendar-alt"></i> Matchs</a></li>
+                    <li><a href="#actualites-section"><i class="fas fa-newspaper"></i> Actualités</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Bannière principale -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Coupe d'Afrique des Nations 2025</h2>
+                <p>Suivez en direct tous les matchs, résultats et actualités du tournoi</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="number">24</span>
+                        <span class="label">Équipes</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">52</span>
+                        <span class="label">Matchs</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">1</span>
+                        <span class="label">Trophée</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contenu principal -->
+    <main class="container">
+        <!-- Barre de date avec navigation -->
+        <section class="date-navigation">
+            <div class="date-container">
+                <button class="nav-btn prev-day">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="current-date">
+                    <h2 id="current-date-display">Samedi 4 janvier 2025</h2>
+                    <p id="match-count">4 matchs aujourd'hui</p>
+                </div>
+                <button class="nav-btn next-day">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="date-filters">
+                <button class="filter-btn active"><i class="fas fa-tv"></i> À la TV</button>
+                <button class="filter-btn"><i class="fas fa-clock"></i> Par heure</button>
+                <button class="filter-btn"><i class="fas fa-filter"></i> Filtres</button>
+            </div>
+        </section>
+
+        <!-- Section des matchs en direct et à venir -->
+        <section id="matches-section" class="matches-section">
+            <!-- Les matchs seront ajoutés dynamiquement par JavaScript -->
+        </section>
+
+        <!-- Section des équipes -->
+        <section id="equipes-section" class="teams-section">
+            <h2><i class="fas fa-users"></i> Équipes de la CAN 2025</h2>
+            <div class="teams-grid">
+                <!-- Les équipes seront ajoutées dynamiquement par JavaScript -->
+            </div>
+        </section>
+
+        <!-- Section des actualités -->
+        <section id="actualites-section" class="news-section">
+            <h2><i class="fas fa-newspaper"></i> Actualités CAN 2025</h2>
+            <div class="news-grid">
+                <!-- Les actualités seront ajoutées dynamiquement par JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-futbol"></i>
+                    <h3>KOORA</h3>
+                    <p>Votre source d'information footballistique africaine</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#">Accueil</a></li>
+                        <li><a href="#equipes-section">Équipes</a></li>
+                        <li><a href="#matches-section">Matchs</a></li>
+                        <li><a href="#actualites-section">Actualités</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h4>À propos</h4>
+                    <p>KOORA est un prototype de site footballistique présenté dans le cadre d'un cours d'introduction au développement web.</p>
+                    <p>Centré sur le football africain et la CAN 2025.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 KOORA - Prototype Éducatif</p>
+                <p class="github-link">
+                    <i class="fab fa-github"></i> 
+                    <a href="#" id="github-link">Voir sur GitHub</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal pour les détails d'équipe -->
+    <div id="team-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-team-details">
+                <!-- Les détails de l'équipe seront chargés ici par JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
